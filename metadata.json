@@ -1,0 +1,6 @@
+{
+  "name": "PIXEL CINEMA - Web Recommendation System",
+  "description": "Web-based Movie Recommendation System project using MovieLens dataset and KNN algorithm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

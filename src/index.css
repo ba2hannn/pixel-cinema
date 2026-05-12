@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Spline+Sans:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Spline Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Press Start 2P", ui-monospace, SFMono-Regular, monospace;
+
+  --color-surface: #170e29;
+  --color-surface-bright: #3e3451;
+  --color-surface-container: #241b36;
+  --color-surface-container-low: #201732;
+  --color-surface-container-high: #2e2541;
+  --color-surface-container-highest: #39304d;
+  --color-surface-container-lowest: #120924;
+  
+  --color-on-surface: #eaddff;
+  --color-on-surface-variant: #cbc4d0;
+  --color-primary: #d2bcfa;
+  --color-on-primary: #38265a;
+  --color-primary-container: #2d1b4e;
+  --color-on-primary-container: #9783bd;
+  
+  --color-secondary: #d3fbff;
+  --color-on-secondary: #00363a;
+  --color-secondary-container: #00eefc;
+  --color-on-secondary-container: #00686f;
+  
+  --color-tertiary: #d7ca00;
+  --color-on-tertiary: #353100;
+  --color-tertiary-container: #b9ae00;
+  --color-on-tertiary-container: #454100;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+
+  --color-outline: #948e99;
+  --color-outline-variant: #49454e;
+  
+  --color-pixel-primary: #d2bcfa;
+  --color-pixel-secondary: #7df4ff;
+  --color-pixel-tertiary: #d7ca00;
+  
+  --color-glitch-red: #ff4f5e;
+  --color-neon-blue: #00eefc;
+  
+  --shadow-chunky: 4px 4px 0px 0px rgba(0,0,0,1);
+  --shadow-chunky-lg: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+    image-rendering: pixelated;
+  }
+}
+
+.pixel-border {
+  @apply border-4 border-black shadow-chunky;
+}
+
+.pixel-button-active:active {
+  @apply translate-x-1 translate-y-1 shadow-none transition-all;
+}
+
+.pixel-text-shadow {
+  text-shadow: 4px 4px 0px rgba(0,0,0,1);
+}
