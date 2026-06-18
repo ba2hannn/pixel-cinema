@@ -45,3 +45,13 @@ odev/
 
 # Docker data
 postgres_data/
+
+# Python files and directories (local only)
+*.py
+*.ipynb
+*.pkl
+*.npy
+python/
+api/
+requirements.txt
+
