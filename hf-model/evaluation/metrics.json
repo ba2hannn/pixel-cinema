@@ -1,0 +1,219 @@
+{
+  "dataset": {
+    "n_ratings": 30770501,
+    "n_users": 200947,
+    "n_movies": 9278,
+    "sparsity": 0.9834956405970435,
+    "rating_min": 0.5,
+    "rating_max": 5.0,
+    "rating_mean": 3.555997577030026
+  },
+  "explained_variance": {
+    "per_component": [
+      0.14193947030097834,
+      0.04036273674079488,
+      0.01769041675723672,
+      0.01608429561742932,
+      0.01238075642414489,
+      0.011523143471748586,
+      0.010532495955550817,
+      0.0076796095518854275,
+      0.006451351391919521,
+      0.005097598645228714,
+      0.004888958772565147,
+      0.00472369469708391,
+      0.0046315288738632875,
+      0.004519647934292116,
+      0.003906909996380134,
+      0.0034258763873581447,
+      0.003331018344769921,
+      0.003311389522667757,
+      0.0032641661200199608,
+      0.0029548891857104445,
+      0.002787736676833825,
+      0.002687859931360936,
+      0.002550416670761219,
+      0.00241901946147986,
+      0.0024204180224385017,
+      0.0023621743907776957,
+      0.002329133972783727,
+      0.0022435320527103707,
+      0.0021611191924116014,
+      0.0021065635402497066,
+      0.002031256199516611,
+      0.001936324012598297,
+      0.0019062082624212824,
+      0.0018375230106371554,
+      0.0017990526049679648,
+      0.0017730689333978085,
+      0.0017532263038474935,
+      0.001720921623643916,
+      0.0016713155451459905,
+      0.0016095068191310927,
+      0.001561467636568761,
+      0.0015365760770884509,
+      0.0015407119908174224,
+      0.0015088607020177721,
+      0.0014861346010050375,
+      0.0014643166281924744,
+      0.0014251530656509343,
+      0.001399903528431245,
+      0.001381709835656014,
+      0.001355752159279455
+    ],
+    "cumulative": 0.3654669181434506
+  },
+  "rmse": {
+    "rmse": 2.677967834371775,
+    "mae": 2.3987446963745724,
+    "rmse_clipped": 2.580832239241607,
+    "n_test": 3076477,
+    "time_s": 1.2881414890289307
+  },
+  "ranking": {
+    "precision_at_k": 0.16789,
+    "recall_at_k": 0.26386322054296985,
+    "ndcg_at_k": 0.2842860299057176,
+    "coverage": 0.10745850398792843,
+    "n_eval_users": 10000,
+    "time_s": 4.202382326126099
+  },
+  "latency": {
+    "avg_ms": 3.8826490100154842,
+    "p95_ms": 6.006421300048714,
+    "max_ms": 6.303041000137455,
+    "n_calls": 100
+  },
+  "qualitative": [
+    {
+      "movie_id": 79132,
+      "title": "Inception",
+      "recommendations": [
+        "Dark Knight, The",
+        "Interstellar",
+        "Dark Knight Rises, The",
+        "Shutter Island",
+        "Prestige, The",
+        "Avatar",
+        "Django Unchained",
+        "Inglourious Basterds",
+        "The Imitation Game",
+        "The Martian"
+      ]
+    },
+    {
+      "movie_id": 263009,
+      "title": "The Matrix Resurrections",
+      "recommendations": [
+        "Prey",
+        "Glass",
+        "Dungeons & Dragons: Honor Among Thieves",
+        "Godzilla vs. Kong",
+        "The Old Guard",
+        "Love and Monsters",
+        "Avatar: The Way of Water",
+        "Army of the Dead",
+        "Wonder Woman 1984",
+        "Zack Snyder's Justice League"
+      ]
+    },
+    {
+      "movie_id": 1,
+      "title": "Toy Story",
+      "recommendations": [
+        "Toy Story 2",
+        "Bug's Life, A",
+        "Willy Wonka & the Chocolate Factory",
+        "Lion King, The",
+        "Aladdin",
+        "Back to the Future",
+        "Independence Day (a.k.a. ID4)",
+        "Monsters, Inc.",
+        "Shrek",
+        "Finding Nemo"
+      ]
+    },
+    {
+      "movie_id": 296,
+      "title": "Pulp Fiction",
+      "recommendations": [
+        "Silence of the Lambs, The",
+        "Seven (a.k.a. Se7en)",
+        "Usual Suspects, The",
+        "Reservoir Dogs",
+        "Léon: The Professional (a.k.a. The Professional) (Léon)",
+        "Fargo",
+        "Trainspotting",
+        "Fight Club",
+        "Taxi Driver",
+        "Forrest Gump"
+      ]
+    },
+    {
+      "movie_id": 109487,
+      "title": "Interstellar",
+      "recommendations": [
+        "The Martian",
+        "The Imitation Game",
+        "Ex Machina",
+        "Inception",
+        "Wolf of Wall Street, The",
+        "Arrival",
+        "Django Unchained",
+        "Dark Knight Rises, The",
+        "Mad Max: Fury Road",
+        "Edge of Tomorrow"
+      ]
+    },
+    {
+      "movie_id": 4226,
+      "title": "Memento",
+      "recommendations": [
+        "Donnie Darko",
+        "Fight Club",
+        "Eternal Sunshine of the Spotless Mind",
+        "Requiem for a Dream",
+        "American History X",
+        "Snatch",
+        "Amelie (Fabuleux destin d'Amélie Poulain, Le)",
+        "Beautiful Mind, A",
+        "Minority Report",
+        "City of God (Cidade de Deus)"
+      ]
+    },
+    {
+      "movie_id": 356,
+      "title": "Forrest Gump",
+      "recommendations": [
+        "Jurassic Park",
+        "Braveheart",
+        "Silence of the Lambs, The",
+        "Lion King, The",
+        "Pulp Fiction",
+        "Apollo 13",
+        "Terminator 2: Judgment Day",
+        "Shawshank Redemption, The",
+        "Speed",
+        "Mrs. Doubtfire"
+      ]
+    }
+  ],
+  "config": {
+    "mode": "heldout",
+    "full_users": false,
+    "test_ratio": 0.1,
+    "n_components": 50,
+    "seed": 42,
+    "k": 10,
+    "relevant_rating": 4.0
+  },
+  "reproducibility": {
+    "consistent_with_saved": true,
+    "max_relative_error": 5.013323745539765e-14,
+    "sklearn_version": "1.3.0"
+  },
+  "timings": {
+    "svd_fit_s": 32.66399955749512,
+    "total_s": 81.85116219520569
+  }
+}
